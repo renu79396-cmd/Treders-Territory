@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="W0KOBhj18X5EvALoP4Y6ZycjK9vXfhnwIpt5_f5tPus" />
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Treders Territory offers market education, forex, metals and commodities insights, watchlists and chart resources.">
+<meta name="robots" content="index,follow"><title>Treders Territory | Global Markets</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html"><span class="logo">TT</span><span>TREDERS <b>TERRITORY</b><small>GLOBAL MARKETS • CLEAR INSIGHTS</small></span></a><button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('show')">☰</button>
+<nav><a href="#markets">Markets</a><a href="#charts">Charts</a><a href="learn.html">Learn</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+<main>
+<section class="hero"><div><p class="eyebrow">YOUR GLOBAL MARKETS DESK</p><h1>Understand markets.<br><em>Make informed decisions.</em></h1><p class="lead">Explore forex, precious metals and commodities with clear market resources, chart tools and educational insights.</p><a class="btn" href="#markets">Explore markets ↓</a></div><div class="hero-card"><span class="live-dot"></span> MARKET WATCH <p class="hero-big">Global markets</p><p class="muted">Charts and market information</p><div class="mini-line"></div><div class="mini-stats"><span>FOREX</span><span>METALS</span><span>COMMODITIES</span></div></div></section>
+<div class="notice"><b>Market data notice:</b> Prices and quotes may be delayed, indicative or unavailable. Always verify values with your regulated broker or exchange before acting.</div>
+<section id="markets" class="section"><div class="section-head"><div><p class="eyebrow">MARKET COVERAGE</p><h2>Explore asset classes</h2></div><p class="muted">A clean starting point for your daily market research.</p></div>
+<div class="cards"><article class="market-card"><div class="symbol">FX</div><h3>Forex</h3><p>Learn about major, minor and emerging currency pairs, exchange rates and macroeconomic drivers.</p><a href="learn.html#forex">Explore forex →</a></article>
+<article class="market-card"><div class="symbol gold">Au</div><h3>Metals</h3><p>Follow gold, silver and other precious and industrial metals through market education and chart resources.</p><a href="learn.html#metals">Explore metals →</a></article>
+<article class="market-card"><div class="symbol blue">Co</div><h3>Commodities</h3><p>Understand energy and agricultural markets, supply-demand factors and commodity price drivers.</p><a href="learn.html#commodities">Explore commodities →</a></article></div></section>
+<section id="charts" class="section"><div class="section-head"><div><p class="eyebrow">CHARTING</p><h2>Market charts</h2></div><span class="pill">Third-party chart widget</span></div>
+<p class="muted">Charts are embedded from TradingView. Availability, symbols, data delays and provider terms are controlled by the provider.</p>
+<div class="chart-wrap"><div class="tradingview-widget-container"><div id="tradingview_ticker"></div><div class="tradingview-widget-copyright">Charts by <a href="https://www.tradingview.com/" rel="noopener" target="_blank">TradingView</a></div></div></div>
+<div class="chart-wrap"><div class="tradingview-widget-container"><div id="tradingview_chart"></div></div></div>
+</section>
+<section class="section split"><div><p class="eyebrow">BUILD YOUR KNOWLEDGE</p><h2>Research before you react.</h2><p class="muted">Markets move for many reasons: interest rates, inflation, economic releases, geopolitics, weather and supply disruptions. Learn the basics before making financial decisions.</p><a class="text-link" href="learn.html">Read market guides →</a></div><div class="quote-box"><p>“A plan, patience and risk awareness matter more than chasing every market move.”</p><small>TREDERS TERRITORY • EDUCATIONAL NOTE</small></div></section>
+<section class="section ad-section"><p class="eyebrow">ADVERTISEMENT</p><div class="ad-placeholder">Advertisement space<br><small>Ads appear here only after an ad network approves the site and its publisher code is installed.</small></div></section>
+</main>
+<footer><div class="footer-brand">TREDERS TERRITORY</div><p>Independent market education and information. Not a broker, exchange or investment adviser.</p><div class="footer-links"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a></div><small>© <span id="year"></span> Treders Territory. All rights reserved.</small></footer>
+<script src="https://s3.tradingview.com/tv.js"></script><script>
+document.getElementById('year').textContent=new Date().getFullYear();
+if(window.TradingView){new TradingView.widget({container_id:"tradingview_chart",width:"100%",height:500,symbol:"FX:EURUSD",interval:"D",timezone:"Etc/UTC",theme:"light",style:"1",locale:"en",toolbar_bg:"#f1f3f6",enable_publishing:false,hide_top_toolbar:false,save_image:false,allow_symbol_change:true});}
+</script>
+<script src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+{"symbols":[{"proName":"FX:EURUSD","title":"EUR/USD"},{"proName":"FX:GBPUSD","title":"GBP/USD"},{"proName":"OANDA:XAUUSD","title":"Gold"},{"proName":"OANDA:XAGUSD","title":"Silver"},{"proName":"NYMEX:CL1!","title":"Crude Oil"},{"proName":"NYMEX:NG1!","title":"Natural Gas"}],"showSymbolLogo":true,"colorTheme":"light","isTransparent":false,"displayMode":"adaptive","locale":"en"}
+</script>
+</body></html>
