@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://treders-territory.netlify.app/sitemap.xml

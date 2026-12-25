@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://clever-bienenstitch-df922d.netlify.app/sitemap.xml
